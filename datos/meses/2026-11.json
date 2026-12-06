@@ -440,6 +440,74 @@
    "grande": true,
    "abre": "blackfriday",
    "titulo": "Black Friday nocturno: cervezas y burgers"
+  },
+  {
+   "id": "n23",
+   "fecha": "2026-11-18",
+   "hora": "4:00 PM",
+   "tipo": "post",
+   "icono": "fiesta",
+   "abre": "patronales",
+   "titulo": "Horario especial y felices fiestas patronales (post e historias)",
+   "detalle": "Las artes del **horario especial** (miércoles 18 al martes 24, carnaval del 25 y cierre del jueves 26) y del saludo **¡Felices fiestas patronales, Apopa!**, cada una en formato post (4:5) y en formato historia (9:16). Abajo están para descargar en su calidad original.",
+   "copy": "Esta semana abrimos una hora más 🎆\nDel miércoles 18 al martes 24 estamos de 8:00 am a 9:00 pm. El jueves 26 estamos cerrados por el convivio navideño con el equipo de Rustik.\n📍 Barrio El Centro, Apopa · frente a Coplasa\n¿Qué día vienes? 👇\n#RustikApopa #OrgulloApopa #ApopaElSalvador #HechoEnApopa #RustikBurgersKaffee #ElSalvador",
+   "notas": [
+    "Antes de publicar: en el arte del horario, el carnaval del miércoles 25 dice «11:30 A.M. - 12:00 P.M.». Sergio decidió abrir hasta las 11:30 pm: revisar esa línea con Visual (el copy no menciona la hora del 25).",
+    "El copy solo usa lo que dice el arte para el 18 al 24 y el jueves 26."
+   ],
+   "material": {
+    "intro": "Artes del horario especial y de las fiestas patronales. Cada archivo se descarga en su calidad original.",
+    "grupos": [
+     {
+      "titulo": "Post (4:5, para el feed)",
+      "tipo": "grid",
+      "items": [
+       {
+        "n": 1,
+        "etiqueta": "Post horario especial",
+        "archivo": "2026-11-n23-1-post-horario-especial.png",
+        "miniatura": "img/2026-11/n23/2026-11-n23-1-post-horario-especial.jpg",
+        "peso": "2.8 MB",
+        "medidas": "Imagen · 1080 × 1350",
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-11/2026-11-n23-1-post-horario-especial.png"
+       },
+       {
+        "n": 2,
+        "etiqueta": "Post felices fiestas patronales",
+        "archivo": "2026-11-n23-2-post-felices-fiestas-patronales.png",
+        "miniatura": "img/2026-11/n23/2026-11-n23-2-post-felices-fiestas-patronales.jpg",
+        "peso": "3.1 MB",
+        "medidas": "Imagen · 1080 × 1350",
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-11/2026-11-n23-2-post-felices-fiestas-patronales.png"
+       }
+      ]
+     },
+     {
+      "titulo": "Historias (9:16)",
+      "tipo": "historias",
+      "items": [
+       {
+        "n": 1,
+        "etiqueta": "Historia horario especial",
+        "archivo": "2026-11-n23-1-historia-horario-especial.png",
+        "miniatura": "img/2026-11/n23/2026-11-n23-1-historia-horario-especial.jpg",
+        "peso": "3.8 MB",
+        "medidas": "Imagen · 1080 × 1920",
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-11/2026-11-n23-1-historia-horario-especial.png"
+       },
+       {
+        "n": 2,
+        "etiqueta": "Historia felices fiestas patronales",
+        "archivo": "2026-11-n23-2-historia-felices-fiestas-patronales.png",
+        "miniatura": "img/2026-11/n23/2026-11-n23-2-historia-felices-fiestas-patronales.jpg",
+        "peso": "10.0 MB",
+        "medidas": "Imagen · 1890 × 3360",
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-11/2026-11-n23-2-historia-felices-fiestas-patronales.png"
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "fechas_grandes": [

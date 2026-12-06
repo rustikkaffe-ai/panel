@@ -1,0 +1,655 @@
+{
+ "mes": "2026-12",
+ "titulo_mes": "Diciembre 2026",
+ "tema": "rojo",
+ "campana": "La",
+ "campana_em": "Recalentada",
+ "eyebrow": "Rustik Burgers & Kaffee · Campaña diciembre 2026",
+ "intro": "El mes de **La Recalentada**, la hamburguesa nueva ($8.50), con las **Papas Mechudas** y los **Chilaquiles Norteños** como comida de temporada, los postres de temporada y por encargo, el **Dúo de burgers** como campaña de fondo y el taller de casitas de jengibre del sábado 19. Toca cualquier pieza del calendario para ver su copy listo para pegar y lo que falta. Las que dicen «ver» abren los detalles de cada fecha grande.",
+ "objetivo": "Ventas del mes. La meta en número la confirma Sergio.",
+ "momentos": [
+  {
+   "fechas": "3 – 4 dic",
+   "titulo": "Llega La Recalentada",
+   "color": "vino",
+   "texto": "Teaser el jueves 3 y lanzamiento propuesto el viernes 4."
+  },
+  {
+   "fechas": "5 – 19 dic",
+   "titulo": "Taller de casitas de jengibre",
+   "color": "ayote",
+   "texto": "Invitación el sábado 5, afiche el miércoles 16 y el taller el sábado 19, de 8 a 10 AM."
+  },
+  {
+   "fechas": "8 – 11 dic",
+   "titulo": "Papas Mechudas y Chilaquiles",
+   "color": "ayote",
+   "texto": "Aperitivo de temporada el martes 8 y desayuno de temporada el viernes 11."
+  },
+  {
+   "fechas": "7 – 18 dic",
+   "titulo": "Postres de temporada y por encargo",
+   "color": "ochre",
+   "texto": "Red velvet y cheesecake de manzana; recordatorio del último día para encargar."
+  },
+  {
+   "fechas": "21 dic – 1 ene",
+   "titulo": "Horarios de Navidad y Fin de Año",
+   "color": "verde",
+   "texto": "Se avisan cuando Sergio los confirme (hoy son tentativos)."
+  }
+ ],
+ "regla": "**La regla:** por ahora **no hay videos de atención**: los 2 por semana de otros meses están suspendidos por decisión de Fátima (18 de noviembre). La venta va en posts, carruseles e historias. Los copys van en **tú**.",
+ "nota": "Las fechas que dicen «propuesta» las puse yo para dar un calendario completo; se mueven cuando Sergio confirme el día de cada cosa. Las piezas sin copy esperan datos de Sergio (ver pendientes). Los horarios de Navidad y Fin de Año son tentativos y no se anuncian hasta que él los confirme.",
+ "etiquetas_dia": {
+  "2026-12-04": "La Recalentada",
+  "2026-12-19": "Taller",
+  "2026-12-24": "Nochebuena",
+  "2026-12-25": "Navidad",
+  "2026-12-31": "Fin de Año"
+ },
+ "precios_confirmados": [
+  "8.50",
+  "14.99",
+  "5.95",
+  "7.95",
+  "26"
+ ],
+ "promociones": [],
+ "piezas": [
+  {
+   "id": "d01",
+   "fecha": "2026-12-05",
+   "hora": "7:30 PM",
+   "tipo": "post",
+   "icono": "fiesta",
+   "abre": "taller",
+   "titulo": "Taller de casitas de jengibre: primera invitación",
+   "detalle": "Primera invitación al taller del **sábado 19 de diciembre**, de 8 a 10 AM (14 días antes). Carrusel de 3: 1) portada con fecha, hora, qué incluye, precio y dirección · 2) precio, cupos y reserva por WhatsApp · 3) video «Materiales incluidos». Abajo están para descargar en su calidad original.",
+   "copy": "Apopa, este diciembre armamos casitas de jengibre 🏠✨\nTe invitamos a nuestro taller de casitas de jengibre: sábado 19 de diciembre, de 8 a 10 am.\nPrecio: $26, con desayuno, dinámicas y materiales incluidos.\nLos cupos son limitados: reserva el tuyo por WhatsApp al 7558 4813 📲\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n¿Con quién armarías tu casita? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HechoEnApopa #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "Pasó del martes 1 al sábado 5 en la noche (pedido de Fátima, 5 dic). Con el taller el 19, son justo los 14 días antes que pide la regla de eventos.",
+    "Sábado es día flojo: fijarlo en el perfil y repostearlo en historias el lunes 7.",
+    "Antes de publicar: en la portada dice «PRCIO $26»; falta la E (PRECIO)."
+   ],
+   "pendientes": [
+    "Cuántos cupos hay y quién da el taller (Sergio y Fátima)"
+   ],
+   "material": {
+    "intro": "Material final, en el orden en que va. Cada archivo se descarga en su calidad original.",
+    "grupos": [
+     {
+      "titulo": "Carrusel (en este orden)",
+      "tipo": "grid",
+      "items": [
+       {
+        "n": 1,
+        "etiqueta": "Portada del taller",
+        "archivo": "2026-12-d01-1-Portada-del-taller.mp4",
+        "miniatura": "img/2026-12/d01/2026-12-d01-1-Portada-del-taller.jpg",
+        "peso": "1.7 MB",
+        "medidas": "Video · 1080 × 1350",
+        "duracion": "5 s",
+        "video": true,
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-12/2026-12-d01-1-Portada-del-taller.mp4"
+       },
+       {
+        "n": 2,
+        "etiqueta": "Precio, cupos y reserva",
+        "archivo": "2026-12-d01-2-Precio-cupos-y-reserva.mp4",
+        "miniatura": "img/2026-12/d01/2026-12-d01-2-Precio-cupos-y-reserva.jpg",
+        "peso": "1.5 MB",
+        "medidas": "Video · 1080 × 1350",
+        "duracion": "5 s",
+        "video": true,
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-12/2026-12-d01-2-Precio-cupos-y-reserva.mp4"
+       },
+       {
+        "n": 3,
+        "etiqueta": "Video materiales incluidos",
+        "archivo": "2026-12-d01-3-Video-materiales-incluidos.mp4",
+        "miniatura": "img/2026-12/d01/2026-12-d01-3-Video-materiales-incluidos.jpg",
+        "peso": "7.4 MB",
+        "medidas": "Video · 1080 × 1350",
+        "duracion": "9 s",
+        "video": true,
+        "hd": "https://github.com/rustikkaffe-ai/panel/releases/download/material-2026-12/2026-12-d01-3-Video-materiales-incluidos.mp4"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "d02",
+   "fecha": "2026-12-03",
+   "hora": "4:00 PM",
+   "tipo": "post",
+   "icono": "burger",
+   "abre": "recalentada",
+   "titulo": "Teaser: ya viene La Recalentada",
+   "detalle": "Primer aviso de la hamburguesa del mes, **sin precio**. Foto o carrusel con los ingredientes: carne de cerdo mechada, escabeche de la casa, berro fresco y mayo chipotle.",
+   "copy": "Ya viene La Recalentada 🔥\nCarne de cerdo mechada, escabeche de la casa, berro fresco y mayo chipotle. Muy pronto en Rustik.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Ya adivinas cuál es? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HamburguesasArtesanales #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "Sale la tarde antes del lanzamiento propuesto (viernes 4). Si Sergio cambia el día de salida a la venta, se mueve."
+   ],
+   "pendientes": [
+    "Confirmar la receta para el copy: pan, si lleva slaw de col, si van papas incluidas (Sergio)"
+   ]
+  },
+  {
+   "id": "d03",
+   "fecha": "2026-12-04",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "burger",
+   "abre": "recalentada",
+   "titulo": "Lanzamiento: La Recalentada (carrusel)",
+   "detalle": "Presentación de la hamburguesa del mes. Se propone el **viernes 4** (mejor alcance en Instagram).\n\nCarrusel: 1) la hamburguesa de frente · 2) lo que lleva, capa por capa · 3) el berro y la mayo chipotle de cerca · 4) precio **$8.50**.",
+   "copy": "Llegó La Recalentada 🔥🍔\nCarne de cerdo mechada, escabeche de la casa, berro fresco y mayo chipotle. $8.50.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Con quién vienes a probarla? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HamburguesasArtesanales #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "**Fecha propuesta:** Sergio no dijo desde cuándo se vende. El post se publica el día en que ya se pueda pedir.",
+    "Antes de publicar: La Recalentada tiene que estar cargada en Oppero con su nombre y precio."
+   ],
+   "pendientes": [
+    "Día en que sale a la venta (Sergio)",
+    "Cargar La Recalentada en Oppero y precio por delivery (Sergio / Ventas)"
+   ]
+  },
+  {
+   "id": "d04",
+   "fecha": "2026-12-04",
+   "hora": "4:00 PM",
+   "tipo": "hist",
+   "icono": "burger",
+   "abre": "recalentada",
+   "titulo": "Historias del lanzamiento de La Recalentada",
+   "detalle": "Historias el mismo día: 1) la hamburguesa · 2) lo que lleva · 3) precio $8.50. Sin texto largo."
+  },
+  {
+   "id": "d05",
+   "fecha": "2026-12-07",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "pan",
+   "abre": "postres",
+   "titulo": "Postres de temporada y por encargo: red velvet y cheesecake de manzana",
+   "detalle": "Presenta los dos postres confirmados. El tercero (quesillo venezolano o tarta vasca) todavía no se menciona.",
+   "copy": "Diciembre se sirve con postre 🍰\nPara diciembre tenemos postres de temporada y por encargo: pastel red velvet y cheesecake de manzana.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Cuál pondrías en tu mesa de Navidad? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HechoEnApopa #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "Sin precios hasta que Sergio los dé. Antes de publicar, agregar cómo se encarga."
+   ],
+   "pendientes": [
+    "Nombres definitivos y precios (Sergio)",
+    "Cómo se encarga y desde cuándo (Sergio)"
+   ]
+  },
+  {
+   "id": "d06",
+   "fecha": "2026-12-16",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "fiesta",
+   "abre": "taller",
+   "titulo": "Taller de casitas de jengibre: este sábado",
+   "detalle": "Afiche del taller con la logística (3 días antes). Historias el jueves 17 y el viernes 18.",
+   "copy": "Apopa, este sábado armamos casitas de jengibre 🏠\nTe esperamos el sábado 19 de diciembre, de 8 a 10 am, en nuestro taller de casitas de jengibre.\nPrecio: $26, con desayuno, dinámicas y materiales incluidos.\nCupos limitados: reserva por WhatsApp al 7558 4813 📲\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n¿Ya tienes con quién ir? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HechoEnApopa #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "Antes de publicar: confirmar que todavía quedan cupos."
+   ]
+  },
+  {
+   "id": "d07",
+   "fecha": "2026-12-17",
+   "hora": "4:00 PM",
+   "tipo": "hist",
+   "icono": "fiesta",
+   "abre": "taller",
+   "titulo": "Historias del taller: cuenta regresiva",
+   "detalle": "Jueves 17 y viernes 18: una historia por día con cuenta regresiva y el WhatsApp para reservar (7558 4813)."
+  },
+  {
+   "id": "d21",
+   "fecha": "2026-12-08",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "burger",
+   "abre": "temporada",
+   "titulo": "Papas Mechudas: el aperitivo de temporada",
+   "detalle": "Presenta la bandeja de aperitivo de la comida de temporada: **Papas Mechudas, $5.95**.",
+   "copy": "Para compartir en la mesa 🍟\nPapas Mechudas, la bandeja de aperitivo de nuestra comida de temporada: $5.95.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Con quién las compartes? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HamburguesasArtesanales #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "Sin ingredientes en el copy: Sergio no los dio. Cuando los confirme, se agregan."
+   ],
+   "pendientes": [
+    "Qué lleva la bandeja de Papas Mechudas, para el copy (Sergio)",
+    "Cargarla en Oppero con nombre y precio (Sergio / Ventas)"
+   ]
+  },
+  {
+   "id": "d22",
+   "fecha": "2026-12-11",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "taza",
+   "abre": "temporada",
+   "titulo": "Chilaquiles Norteños: el desayuno de temporada",
+   "detalle": "Presenta el desayuno de la comida de temporada: **Chilaquiles Norteños, $7.95**. Foto de frente, con el huevo estrellado arriba.",
+   "copy": "El desayuno de diciembre 🌶️\nChilaquiles Norteños: nachos de tortilla salteados en salsa roja, con cerdo mechado, un huevo estrellado, queso rallado, cebolla y cilantro. $7.95.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Desayunos hasta las 11 am\n¿Con quién vienes a desayunar? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #CaféDeEspecialidad #DiciembreEnRustik #FoodieSV",
+   "notas": [
+    "El detalle de la receta tiene una palabra que no se entiende («Mha»); no va en el copy hasta confirmarla."
+   ],
+   "pendientes": [
+    "Confirmar la palabra «Mha» de la receta (Sergio)",
+    "Cargarlos en Oppero con nombre y precio (Sergio / Ventas)"
+   ]
+  },
+  {
+   "id": "d09",
+   "fecha": "2026-12-19",
+   "tipo": "fecha",
+   "grande": true,
+   "icono": "fiesta",
+   "abre": "taller",
+   "titulo": "Taller de casitas de jengibre (8 a 10 AM)"
+  },
+  {
+   "id": "d10",
+   "fecha": "2026-12-19",
+   "hora": "8:00 AM",
+   "tipo": "hist",
+   "icono": "fiesta",
+   "abre": "taller",
+   "titulo": "Historias de hoy: taller de casitas de jengibre",
+   "detalle": "Historias de desayuno del sábado: «hoy hacemos casitas de jengibre»."
+  },
+  {
+   "id": "d11",
+   "fecha": "2026-12-14",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "pan",
+   "titulo": "La vitrina: galletas choco chips y pan de banano",
+   "detalle": "Foto de la vitrina con las galletas choco chips y el pan de banano.",
+   "copy": "Para acompañar tu café ☕\nEn la vitrina de Rustik: galletas choco chips y pan de banano.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Con cuál te quedas? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #CaféDeEspecialidad #DiciembreEnRustik #FoodieSV",
+   "pendientes": [
+    "Precios de las galletas choco chips y del pan de banano (Sergio), por si se quieren poner"
+   ]
+  },
+  {
+   "id": "d12",
+   "fecha": "2026-12-15",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "caja",
+   "abre": "delivery",
+   "titulo": "Delivery propio: pídelo directo",
+   "detalle": "Recordatorio del delivery propio. Sin promoción: la mecánica no está decidida.",
+   "copy": "Pídelo directo 🛵\nPide por WhatsApp al 7558 4813 o desde el link de la bio. Envío gratis desde $15.\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Qué pedirías hoy? 👇\n#RustikApopa #DeliveryPropio #PideDirecto #RustikDelivery #ApopaElSalvador #DiciembreEnRustik",
+   "notas": [
+    "Si Sergio y Fátima eligen un código de descuento u otra mecánica, este post la anuncia (con su fecha de fin)."
+   ],
+   "pendientes": [
+    "Mecánica y fechas de la promo de delivery propio (Sergio y Fátima)"
+   ]
+  },
+  {
+   "id": "d13",
+   "fecha": "2026-12-16",
+   "hora": "4:00 PM",
+   "tipo": "hist",
+   "icono": "burger",
+   "abre": "recalentada",
+   "titulo": "Historias: ¿ya probaste La Recalentada? (encuesta)",
+   "detalle": "Segunda aparición de La Recalentada, con formato distinto al lanzamiento: encuesta en historias."
+  },
+  {
+   "id": "d14",
+   "fecha": "2026-12-18",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "pan",
+   "abre": "postres",
+   "titulo": "Postres por encargo: recordatorio de último día",
+   "detalle": "Recordatorio de que se acerca el último día para encargar postres antes del 24.",
+   "notas": [
+    "Sin copy: falta el último día para encargar y cómo se encarga. Si el último día es antes del 18, este post se mueve."
+   ],
+   "pendientes": [
+    "Último día para encargar y cómo (Sergio)"
+   ]
+  },
+  {
+   "id": "d15",
+   "fecha": "2026-12-21",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Horarios del 24 y del 25",
+   "detalle": "Aviso de los horarios de Navidad con tiempo.",
+   "notas": [
+    "Sin copy: Sergio dijo que el jueves 24 «normalmente» cierra a las 5 pm y que el viernes 25 está «tentativamente cerrado». No se anuncia hasta confirmarlo."
+   ],
+   "pendientes": [
+    "Confirmar horarios del jueves 24 y viernes 25 (Sergio)"
+   ]
+  },
+  {
+   "id": "d16",
+   "fecha": "2026-12-23",
+   "hora": "8:00 AM",
+   "tipo": "hist",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Historias: horario de mañana",
+   "detalle": "Historia con el horario del jueves 24 y del viernes 25, ya confirmado.",
+   "pendientes": [
+    "Confirmar horarios del jueves 24 y viernes 25 (Sergio)"
+   ]
+  },
+  {
+   "id": "d17",
+   "fecha": "2026-12-24",
+   "tipo": "fecha",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Jueves 24: cierre a las 5 pm (por confirmar)"
+  },
+  {
+   "id": "d18",
+   "fecha": "2026-12-25",
+   "tipo": "fecha",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Navidad: cerrado o abre más tarde (por confirmar)"
+  },
+  {
+   "id": "d19",
+   "fecha": "2026-12-28",
+   "hora": "11:00 AM",
+   "tipo": "post",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Horarios del 31 y del 1 de enero",
+   "detalle": "Aviso de los horarios de Fin de Año.",
+   "notas": [
+    "Sin copy: Sergio dijo «lo mismo» que el 24 y el 25, y todavía es tentativo."
+   ],
+   "pendientes": [
+    "Confirmar horarios del jueves 31 y del 1 de enero (Sergio)"
+   ]
+  },
+  {
+   "id": "d20",
+   "fecha": "2026-12-31",
+   "tipo": "fecha",
+   "icono": "sobre",
+   "abre": "horarios",
+   "titulo": "Jueves 31: Fin de Año, cierre a las 5 pm (por confirmar)"
+  }
+ ],
+ "fechas_grandes": [
+  {
+   "id": "recalentada",
+   "titulo": "La Recalentada",
+   "boton": "La Recalentada",
+   "resumen": "El producto del mes",
+   "meta": "Lanzamiento propuesto vie 4 dic · precio decidido",
+   "icono": "burger",
+   "color": "vino",
+   "decision": "La hamburguesa del mes es **La Recalentada** ($8.50): carne de cerdo mechada, escabeche de la casa, berro fresco y mayo chipotle. Es la hamburguesa de la comida de temporada. El **Dúo de burgers** sigue como campaña de fondo.",
+   "secciones": [
+    {
+     "titulo": "Fechas",
+     "puntos": [
+      "Jueves 3, 4:00 PM: teaser (sin precio).",
+      "Viernes 4, 11:00 AM: post de lanzamiento (fecha propuesta) y historias a las 4:00 PM.",
+      "Miércoles 16, 4:00 PM: historias con encuesta, otro formato."
+     ]
+    },
+    {
+     "titulo": "Copy sugerido",
+     "copy": "Llegó La Recalentada 🔥🍔\nCarne de cerdo mechada, escabeche de la casa, berro fresco y mayo chipotle. $8.50.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Con quién vienes a probarla? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HamburguesasArtesanales #DiciembreEnRustik #FoodieSV",
+     "copy_cuando": "Viernes 4 de diciembre · 11:00 AM (propuesta)"
+    }
+   ],
+   "listo": [
+    "Nombre y precio ($8.50) dichos por Sergio."
+   ],
+   "pendientes": [
+    "Día en que sale a la venta.",
+    "Confirmar receta: pan, si lleva slaw de col, si van papas incluidas.",
+    "Cargar en Oppero y precio por delivery.",
+    "Arte y fotos (Visual)."
+   ]
+  },
+  {
+   "id": "taller",
+   "titulo": "Taller de casitas de jengibre",
+   "boton": "Taller de jengibre",
+   "resumen": "El evento propio de diciembre",
+   "meta": "Sábado 19 de diciembre · 8 a 10 AM · $26 · decidido",
+   "icono": "fiesta",
+   "color": "ayote",
+   "decision": "Taller de casitas de jengibre el **sábado 19 de diciembre**, de 8 a 10 AM, con desayuno, dinámicas y materiales incluidos. Precio: **$26**. Cupos limitados; se reserva por WhatsApp al 7558 4813. Es el evento propio del mes. Pasó del sábado 12 al 19 (Fátima, 5 dic). El convivio navideño es el jueves 26 de noviembre y ya está anunciado.",
+   "secciones": [
+    {
+     "titulo": "Fechas",
+     "puntos": [
+      "Sábado 5, en la noche: primera invitación (carrusel).",
+      "Miércoles 16, 11:00 AM: afiche con la logística.",
+      "Jueves 17 y viernes 18: historias con cuenta regresiva.",
+      "Sábado 19, 8:00 AM: historias de «hoy»."
+     ]
+    },
+    {
+     "titulo": "Copy sugerido",
+     "copy": "Apopa, este diciembre armamos casitas de jengibre 🏠✨\nTe invitamos a nuestro taller de casitas de jengibre: sábado 19 de diciembre, de 8 a 10 am.\nPrecio: $26, con desayuno, dinámicas y materiales incluidos.\nLos cupos son limitados: reserva el tuyo por WhatsApp al 7558 4813 📲\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n¿Con quién armarías tu casita? Etiquétalo 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HechoEnApopa #DiciembreEnRustik #FoodieSV",
+     "copy_cuando": "Sábado 5 de diciembre · en la noche"
+    }
+   ],
+   "listo": [
+    "Fecha y hora: sábado 19 de diciembre, de 8 a 10 AM.",
+    "Precio: $26, con desayuno, dinámicas y materiales incluidos.",
+    "Reserva por WhatsApp al 7558 4813.",
+    "Carrusel de invitación (3 láminas), en HD en la pieza del sábado 5."
+   ],
+   "pendientes": [
+    "Cuántos cupos hay.",
+    "Quién lo da."
+   ]
+  },
+  {
+   "id": "temporada",
+   "titulo": "Comida de temporada",
+   "boton": "Comida de temporada",
+   "resumen": "Burger, aperitivo y desayuno",
+   "meta": "Decidido · fecha de salida por confirmar",
+   "icono": "taza",
+   "color": "ayote",
+   "decision": "La comida de temporada de diciembre tiene tres platos: la hamburguesa **La Recalentada** ($8.50), el aperitivo **Papas Mechudas** ($5.95, bandeja) y el desayuno **Chilaquiles Norteños** ($7.95).",
+   "secciones": [
+    {
+     "titulo": "Fechas",
+     "puntos": [
+      "Jueves 3 y viernes 4: teaser y lanzamiento de La Recalentada.",
+      "Martes 8, 11:00 AM: Papas Mechudas.",
+      "Viernes 11, 11:00 AM: Chilaquiles Norteños."
+     ]
+    },
+    {
+     "titulo": "Copy sugerido",
+     "copy": "El desayuno de diciembre 🌶️\nChilaquiles Norteños: nachos de tortilla salteados en salsa roja, con cerdo mechado, un huevo estrellado, queso rallado, cebolla y cilantro. $7.95.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Desayunos hasta las 11 am\n¿Con quién vienes a desayunar? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #CaféDeEspecialidad #DiciembreEnRustik #FoodieSV",
+     "copy_cuando": "Viernes 11 de diciembre · 11:00 AM"
+    }
+   ],
+   "listo": [
+    "Nombres y precios de los tres platos."
+   ],
+   "pendientes": [
+    "Desde qué día se venden.",
+    "Ingredientes de las Papas Mechudas y palabra «Mha» de los chilaquiles.",
+    "Cargar los tres en Oppero."
+   ]
+  },
+  {
+   "id": "postres",
+   "titulo": "Postres de temporada y por encargo",
+   "boton": "Postres",
+   "resumen": "Red velvet y cheesecake de manzana",
+   "meta": "Decidido · tercer postre y precios pendientes",
+   "icono": "pan",
+   "color": "ochre",
+   "decision": "Postres de temporada y por encargo: **pastel red velvet** y **cheesecake de manzana**. El tercero está en debate entre quesillo venezolano y tarta vasca. Además, galletas choco chips y pan de banano en la vitrina.",
+   "secciones": [
+    {
+     "titulo": "Fechas",
+     "puntos": [
+      "Lunes 7, 11:00 AM: presentación de los postres.",
+      "Lunes 14, 11:00 AM: la vitrina (galletas y pan de banano).",
+      "Viernes 18, 11:00 AM: recordatorio de último día para encargar (la fecha depende de lo que diga Sergio)."
+     ]
+    },
+    {
+     "titulo": "Copy sugerido",
+     "copy": "Diciembre se sirve con postre 🍰\nPara diciembre tenemos postres de temporada y por encargo: pastel red velvet y cheesecake de manzana.\n📍 Barrio El Tránsito, Apopa · frente a Coplasa\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Cuál pondrías en tu mesa de Navidad? 👇\n#RustikApopa #RustikBurgersKaffee #ApopaElSalvador #HechoEnApopa #DiciembreEnRustik #FoodieSV",
+     "copy_cuando": "Lunes 7 de diciembre · 11:00 AM"
+    }
+   ],
+   "listo": [
+    "Los dos primeros postres y la vitrina."
+   ],
+   "pendientes": [
+    "Definir el tercer postre.",
+    "Nombres definitivos y precios.",
+    "Cómo se encarga, desde cuándo y último día para encargar antes del 24."
+   ]
+  },
+  {
+   "id": "delivery",
+   "titulo": "Delivery propio",
+   "boton": "Delivery propio",
+   "resumen": "Sin promoción todavía",
+   "meta": "Mecánica por decidir",
+   "icono": "caja",
+   "color": "verde",
+   "decision": "Sergio dijo: «Delivery propio si necesita estrategias, código de descuento o algo para resaltarlo.» Todavía no hay mecánica: no hay promoción en diciembre hasta decidirla.",
+   "secciones": [
+    {
+     "titulo": "Fechas",
+     "puntos": [
+      "Martes 15, 11:00 AM: recordatorio de pedir directo, sin promoción."
+     ]
+    },
+    {
+     "titulo": "Copy sugerido",
+     "copy": "Pídelo directo 🛵\nPide por WhatsApp al 7558 4813 o desde el link de la bio. Envío gratis desde $15.\n⏰ Domingo a jueves de 8 am a 8 pm · viernes y sábado hasta las 9 pm\n¿Qué pedirías hoy? 👇\n#RustikApopa #DeliveryPropio #PideDirecto #RustikDelivery #ApopaElSalvador #DiciembreEnRustik",
+     "copy_cuando": "Martes 15 de diciembre · 11:00 AM"
+    }
+   ],
+   "listo": [
+    "Envío gratis desde $15 (ya confirmado)."
+   ],
+   "pendientes": [
+    "Elegir la mecánica (código de descuento u otra) y sus fechas, con fecha de fin.",
+    "Precio por delivery de La Recalentada y del Dúo."
+   ]
+  },
+  {
+   "id": "horarios",
+   "titulo": "Horarios de Navidad y Fin de Año",
+   "boton": "Horarios",
+   "resumen": "24, 25, 31 y 1 de enero",
+   "meta": "Todo tentativo",
+   "icono": "sobre",
+   "color": "ochre",
+   "decision": "Lo que dijo Sergio, tal cual y todo tentativo: el jueves 24 «normalmente se cierra a las 5 de la tarde»; el viernes 25 «tentativamente cerrado, si no es que se abre más tarde»; «lo mismo» para el jueves 31 y el 1 de enero. No se anuncia ningún horario hasta que él lo confirme.",
+   "secciones": [
+    {
+     "titulo": "Fechas de los anuncios",
+     "puntos": [
+      "Lunes 21, 11:00 AM: horarios del 24 y del 25.",
+      "Miércoles 23, 8:00 AM: historia con el horario de mañana.",
+      "Lunes 28, 11:00 AM: horarios del 31 y del 1 de enero."
+     ]
+    }
+   ],
+   "listo": [],
+   "pendientes": [
+    "Horario del jueves 24, viernes 25, jueves 31 y viernes 1 de enero (Sergio)."
+   ]
+  }
+ ],
+ "pendientes": [
+  {
+   "que": "Día en que sale a la venta La Recalentada (el lanzamiento del 4 de dic es una propuesta)",
+   "quien": "Sergio"
+  },
+  {
+   "que": "La Recalentada: en el audio Sergio dijo cerdo mechado, slaw de col, berro, aderezo chipotle, pan brioche y papas; en el menú de temporada dice cerdo mechado, escabeche de la casa, berro y mayo chipotle. Confirmar cuál es la receta final y si van papas",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Cargar La Recalentada en Oppero con nombre y precio, y precio por delivery",
+   "quien": "Sergio / Ventas"
+  },
+  {
+   "que": "Arte y fotos de La Recalentada",
+   "quien": "Visual"
+  },
+  {
+   "que": "Postres: nombres y precios, y definir el tercero (quesillo venezolano o tarta vasca)",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Postres por encargo: cómo se encarga, desde cuándo y último día para encargar",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Precios de las galletas choco chips y del pan de banano",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Comida de temporada: desde qué día se vende; ingredientes de las Papas Mechudas; palabra «Mha» de los chilaquiles; cargar en Oppero",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Taller de casitas de jengibre (sáb 19): cuántos cupos hay y quién lo da",
+   "quien": "Sergio y Fátima"
+  },
+  {
+   "que": "Horarios: confirmar jueves 24, viernes 25, jueves 31 y viernes 1 de enero",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Delivery propio: ¿código de descuento u otra mecánica? Fechas",
+   "quien": "Sergio y Fátima"
+  },
+  {
+   "que": "Confirmar la meta de ventas del mes",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Nombre o concepto del mes",
+   "quien": "Fátima"
+  },
+  {
+   "que": "Pauta de diciembre: montos y qué se pauta",
+   "quien": "Sergio y Fátima"
+  },
+  {
+   "que": "Qué se queda y qué se va de noviembre (pan de muerto, Ayote en Miel Latte, Dúo)",
+   "quien": "Sergio"
+  },
+  {
+   "que": "Cómo cerramos el año en contenido (¿pieza de agradecimiento?)",
+   "quien": "Sergio y Fátima"
+  },
+  {
+   "que": "Qué funcionó en noviembre para variarlo en formato",
+   "quien": "Fátima"
+  }
+ ],
+ "pie": "Armado el 18 de noviembre de 2026 con las respuestas de Sergio al brief de diciembre y las decisiones de Fátima del mismo día."
+}
